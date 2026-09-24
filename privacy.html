@@ -62,7 +62,7 @@
     </div>
     <article class="card">
       <h1>Privacy Policy for SUPKA</h1>
-      <p class="meta">Last updated: September 15, 2026</p>
+      <p class="meta">Last updated: September 23, 2026</p>
 
       <p>At SUPKA, we value your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile applications on iPhone and iPad, and the optional Apple Watch companion.</p>
 
@@ -70,10 +70,10 @@
       <ul>
         <li><strong>Location Data:</strong> We collect precise GPS location on your device to record paddling routes and show your position on the map during an active workout. Full route tracks are stored locally on your phone by default. When you start a session on Apple Watch, GPS may also be collected on the Watch for that Watch-owned workout.</li>
         <li><strong>Account Information:</strong> When you sign in with Apple or Google, we receive basic profile information (such as name and email) from that provider.</li>
-        <li><strong>Workout Summaries:</strong> If you use SUPKA Cloud Sync (Pro / soft trial), we store workout summary metrics (distance, duration, speeds, and similar stats). We do not upload your raw GPS track to our cloud database.</li>
-        <li><strong>Photos:</strong> Workout photos you add are stored on your device. Optional cloud photo storage may be offered later; if enabled, that would be disclosed in-app and governed by this policy.</li>
+        <li><strong>Workout summaries:</strong> Sessions stay on this phone. If you are signed in with Apple or Google, SUPKA may copy existing workout summary metrics (distance, duration, speeds, and similar stats) from an older cloud account onto this phone once, and may upload pending summaries once while an App Store subscription is still active. After that, new sessions stay on the phone. SUPKA does not upload your GPS track or photos to SUPKA servers.</li>
+        <li><strong>Photos:</strong> Workout photos you add stay on your device and in your photo library. SUPKA does not upload them to SUPKA servers.</li>
         <li><strong>Backups you choose:</strong> You may back up workouts and settings to <strong>iCloud</strong> or <strong>Google Drive</strong> using your own Apple / Google account quota. Those backups are controlled by you and subject to Apple’s or Google’s terms for that storage.</li>
-        <li><strong>Weather / water context:</strong> Approximate location may be used to fetch weather (WeatherKit / Open-Meteo) and water-temperature context via our cloud function and public data providers (for example USGS, NOAA).</li>
+        <li><strong>Weather / water context:</strong> Approximate location may be used to fetch air weather (WeatherKit / Open-Meteo) and water temperature from public sources. When those sources have no sample, the same request may go to a SUPKA function.</li>
         <li><strong>Usage / diagnostics:</strong> We may process diagnostic information to improve stability (for example via Firebase).</li>
       </ul>
 
@@ -101,19 +101,21 @@
       <ul>
         <li>Provide tracking, mapping, statistics, and related features on your devices</li>
         <li>Enable <strong>Liveguard</strong>: when you choose, SUPKA opens the system share sheet so you can send a Maps location pin via an app you select. Liveguard does not stream your location to a SUPKA live-tracking server</li>
-        <li>Sync Cloud Sync summaries when you are signed in and entitled (soft trial or Pro)</li>
+        <li>Keep sessions on this phone, and back them up to iCloud or Google Drive when you choose</li>
+        <li>Copy older cloud summaries onto this phone once for an existing signed-in account</li>
         <li>Show weather and water context</li>
         <li>Improve app performance and fix technical issues</li>
       </ul>
 
       <h2>3. Soft trial, Pro, and payments</h2>
-      <p>Most SUPKA features that run on your device are <strong>free forever</strong>, including GPS tracking, Logbook, maps, statistics, training load / effort, and local import/export.</p>
-      <p><strong>SUPKA Pro</strong> is Cloud Sync (and restore on a new phone). A time-limited soft trial may unlock Cloud Sync without a card. Paid Cloud Sync subscriptions (for example monthly or yearly) may be offered through the App Store when purchases are enabled; billing is handled by Apple. Lifetime unlocks are not currently offered.</p>
+      <p>A 14-day period on this device unlocks the full app. It is not an App Store introductory offer.</p>
+      <p>After that period, recording and Live Activity, the Logbook and session map, photos on the device, Liveguard, Apple Watch recording, iCloud and Google Drive backup, GPX and FIT import and export, settings and heart-rate zones, and air weather stay available.</p>
+      <p><strong>Lifetime</strong> unlocks route replay, share cards, statistics and trends, the route planner, and water temperature. It is a one-time App Store purchase. An existing monthly or yearly subscription stays unlocked while Apple reports it as active. Apple handles billing and refunds. The price shown in the app is the App Store price.</p>
 
       <h2>4. Data Deletion</h2>
       <p><strong>Signed-in users (Apple / Google):</strong> Profile → Account → <strong>Delete Account</strong> → confirm → type <strong>DELETE</strong>.</p>
-      <p>This removes your Firebase Auth account, cloud sync workout summaries, SUPKA workouts and avatar on this device, and paid Pro entitlement stubs on device.</p>
-      <p>This does <strong>not</strong> automatically remove backup files in <strong>iCloud</strong> or <strong>Google Drive</strong> (delete those in Apple/Google apps), or App Store purchases/subscriptions (manage in Apple ID settings; deleting the app account does not refund purchases).</p>
+      <p>This removes your Firebase Auth account, cloud workout summaries for that account, SUPKA workouts and avatar on this device, and the paid entitlement cache on the device. The 14-day clock on the device may remain.</p>
+      <p>After you type DELETE, you can also choose to delete the SUPKA backup file in <strong>iCloud</strong> and <strong>Google Drive</strong>. If you keep it, that file stays in your account. App Store purchases and subscriptions stay in your Apple ID (deleting the app account does not refund purchases).</p>
       <p>You may also email <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>; in-app Delete Account is the primary path. Guests have no cloud account — delete workouts in Logbook or remove the app. Revoke HealthKit access in iOS Settings → Health → Data Access &amp; Devices.</p>
 
       <h2>5. Your Rights</h2>
