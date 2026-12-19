@@ -62,74 +62,60 @@
     </div>
     <article class="card">
       <h1>Privacy Policy for SUPKA</h1>
-      <p class="meta">Last updated: September 23, 2026</p>
+      <p class="meta">Last updated: 19 December 2026</p>
 
-      <p>At SUPKA, we value your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile applications on iPhone and iPad, and the optional Apple Watch companion.</p>
+      <p>This Privacy Policy explains how SUPKA handles information. The operator is <strong>Andrii Ihnatkin, an individual operating under the AviLab brand</strong> (“we”, “us”). AviLab is a brand name, not a corporation or separate legal entity. Contact: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>.</p>
 
-      <h2>1. Information We Collect</h2>
-      <ul>
-        <li><strong>Location Data:</strong> We collect precise GPS location on your device to record paddling routes and show your position on the map during an active workout. Full route tracks are stored locally on your phone by default. When you start a session on Apple Watch, GPS may also be collected on the Watch for that Watch-owned workout.</li>
-        <li><strong>Account Information:</strong> When you sign in with Apple or Google, we receive basic profile information (such as name and email) from that provider.</li>
-        <li><strong>Workout summaries:</strong> Sessions stay on this phone. If you are signed in with Apple or Google, SUPKA may copy existing workout summary metrics (distance, duration, speeds, and similar stats) from an older cloud account onto this phone once, and may upload pending summaries once while an App Store subscription is still active. After that, new sessions stay on the phone. SUPKA does not upload your GPS track or photos to SUPKA servers.</li>
-        <li><strong>Photos:</strong> Workout photos you add stay on your device and in your photo library. SUPKA does not upload them to SUPKA servers.</li>
-        <li><strong>Backups you choose:</strong> You may back up workouts and settings to <strong>iCloud</strong> or <strong>Google Drive</strong> using your own Apple / Google account quota. Those backups are controlled by you and subject to Apple’s or Google’s terms for that storage.</li>
-        <li><strong>Weather / water context:</strong> Approximate location may be used to fetch air weather (WeatherKit / Open-Meteo) and water temperature from public sources. When those sources have no sample, the same request may go to a SUPKA function.</li>
-        <li><strong>Usage / diagnostics:</strong> We may process diagnostic information to improve stability (for example via Firebase).</li>
-      </ul>
+      <p>SUPKA is a paddling companion for iPhone, iPad, and Apple Watch. The practices below describe the current product. Guest use does not require a SUPKA account.</p>
 
-      <h3>Apple Watch companion</h3>
-      <p>When the Apple Watch companion is installed, with your permission the Watch app may use:</p>
-      <ul>
-        <li><strong>Heart rate and workout session data</strong> via HealthKit / workout APIs during a session</li>
-        <li><strong>Location</strong> on the Watch to record route and distance for Watch-started paddles</li>
-        <li><strong>Motion / stroke sensing</strong> on the wrist for paddle cadence estimates</li>
-        <li><strong>WatchConnectivity</strong> to send session metrics and finished workouts to the paired iPhone Logbook</li>
-      </ul>
-      <p>Watch-started workouts are owned on the Watch (HealthKit) and synced to the iPhone Logbook. Phone-only sessions remain tagged as iPhone.</p>
+      <h2>1. Information on your device</h2>
+      <p>Workouts, GPS tracks, photos you attach, and settings are stored locally, including a local database and photo files. You can delete workouts in the app.</p>
 
-      <h3>Weather and water conditions</h3>
-      <p>SUPKA may use your approximate location to show weather and water context:</p>
-      <ul>
-        <li><strong>Apple WeatherKit</strong> (primary on iOS when available), with <a href="https://weatherkit.apple.com/legal-attribution.html">Apple’s legal attribution</a></li>
-        <li><strong>Open-Meteo</strong> as a fallback air-weather source</li>
-        <li>Public water / ocean data providers (for example USGS, NOAA) where available</li>
-      </ul>
-      <p>Weather and water information is for convenience only and is not a substitute for official marine forecasts or safety advice.</p>
+      <h2>2. Location</h2>
+      <p>Precise GPS is used to record a session and draw the route, including in the background while a workout is running if you allow Always location. The session stays on this phone. If backup is available, a copy can go to your iCloud or Google Drive, into your quota — not to a route store controlled by the operator.</p>
+      <p>When you start a session on Apple Watch, GPS may also be collected on the Watch for that Watch-started workout.</p>
 
-      <h2>2. How We Use Your Information</h2>
-      <p>Your data is used to:</p>
-      <ul>
-        <li>Provide tracking, mapping, statistics, and related features on your devices</li>
-        <li>Enable <strong>Liveguard</strong>: when you choose, SUPKA opens the system share sheet so you can send a Maps location pin via an app you select. Liveguard does not stream your location to a SUPKA live-tracking server</li>
-        <li>Keep sessions on this phone, and back them up to iCloud or Google Drive when you choose</li>
-        <li>Copy older cloud summaries onto this phone once for an existing signed-in account</li>
-        <li>Show weather and water context</li>
-        <li>Improve app performance and fix technical issues</li>
-      </ul>
+      <h2>3. Apple Health</h2>
+      <p>With your permission, SUPKA reads workout and related activity information from HealthKit, including activity summaries, exercise time, estimated effort, heart rate, energy, distance, and relevant workout information. It may write workout information, including workouts, heart rate, active energy, distance, workout routes, running speed, and effort score, and paddle-sports distance where the system supports it. This is so sessions can appear in Health and Activity rings. SUPKA does not read or write every HealthKit category. You can revoke access in iOS Settings → Health. We do not sell Health data.</p>
 
-      <h2>3. Soft trial, Pro, and payments</h2>
+      <h2>4. Apple Watch</h2>
+      <p>The Watch app may use heart rate, a workout session, motion for paddle cadence, and heading for the compass display. Live metrics go to the paired iPhone over WatchConnectivity. The Watch app does not run independently of the iPhone.</p>
+
+      <h2>5. Weather and water</h2>
+      <p>Approximate location may be sent to <strong>Apple WeatherKit</strong>, or to <strong>Open-Meteo</strong> if WeatherKit is unavailable. See <a href="https://weatherkit.apple.com/legal-attribution.html">Apple’s WeatherKit attribution</a>.</p>
+      <p>The phone requests water temperature from on-device and public sources, such as USGS or NOAA where those datasets exist. If those sources cannot provide a value, the application may show that the water temperature is unavailable. SUPKA does not use a Cloud Function fallback when those sources have no sample.</p>
+      <p>Weather and water information is for convenience only. It is not a marine forecast you should trust for safety-critical decisions.</p>
+
+      <h2>6. Maps</h2>
+      <p>On iPhone, maps use Apple MapKit. Some previews use OpenStreetMap tiles. Reverse geocoding may use OpenStreetMap Nominatim. If GPS is unavailable, an IP lookup (ipwho.is) may be used only as a fallback for a coarse location.</p>
+
+      <h2>7. Photos</h2>
+      <p>Camera and photo library access are used to take or attach session photos and to save share cards you ask for. Photos stay on the phone. SUPKA does not upload photos to a photo store controlled by the operator.</p>
+
+      <h2>8. Accounts and copies</h2>
+      <p>SUPKA operates in guest-only mode. The current implementation does not use Firebase Authentication or Cloud Firestore for a SUPKA user account, and the app does not use Apple or Google sign-in to create or delete a SUPKA account.</p>
+      <p>Google sign-in is used for Google Drive backup. iCloud backup uses the device’s iCloud container, not an in-app Apple account sign-in. A backup copy, when one is made, stays in your iCloud or Google Drive quota until you delete it there. Those backups are controlled by you and are subject to Apple’s or Google’s terms for that storage. We do not keep a SUPKA route database or Pro summaries in Firestore.</p>
+
+      <h2>9. Liveguard and SOS</h2>
+      <p>These features do <strong>not</strong> call 911 or emergency services, and the application does not itself contact emergency services. They do not stream live location to a server controlled by the operator.</p>
+      <p>If you save a contact (name and number you type yourself — the app does not read your address book) and you use SOS or a Liveguard share, the application opens the Messages composer or the system share sheet with prepared information, including a Maps pin and a short status. The application does not automatically send or deliver an SMS or emergency message, and it does not guarantee that a message will be delivered. If you turned on a Liveguard option, the application may open that composer or share sheet at session start or finish; it still does not send the message itself.</p>
+
+      <h2>10. Trial, Lifetime, and payments</h2>
       <p>A 14-day period on this device unlocks the full app. It is not an App Store introductory offer.</p>
       <p>After that period, recording and Live Activity, the Logbook and session map, photos on the device, Liveguard, Apple Watch recording, iCloud and Google Drive backup, GPX and FIT import and export, settings and heart-rate zones, and air weather stay available.</p>
-      <p><strong>Lifetime</strong> unlocks route replay, share cards, statistics and trends, the route planner, and water temperature. It is a one-time App Store purchase. An existing monthly or yearly subscription stays unlocked while Apple reports it as active. Apple handles billing and refunds. The price shown in the app is the App Store price.</p>
+      <p><strong>Lifetime</strong> unlocks route replay, share cards, statistics and trends, the route planner, and water temperature. It is a one-time App Store purchase. An existing monthly or yearly subscription stays unlocked while Apple reports it as active. Apple handles billing and refunds. Whether a product is offered, and its price, depends on the App Store listing. We do not receive your card number.</p>
 
-      <h2>4. Data Deletion</h2>
-      <p><strong>Signed-in users (Apple / Google):</strong> Profile → Account → <strong>Delete Account</strong> → confirm → type <strong>DELETE</strong>.</p>
-      <p>This removes your Firebase Auth account, cloud workout summaries for that account, SUPKA workouts and avatar on this device, and the paid entitlement cache on the device. The 14-day clock on the device may remain.</p>
-      <p>After you type DELETE, you can also choose to delete the SUPKA backup file in <strong>iCloud</strong> and <strong>Google Drive</strong>. If you keep it, that file stays in your account. App Store purchases and subscriptions stay in your Apple ID (deleting the app account does not refund purchases).</p>
-      <p>You may also email <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>; in-app Delete Account is the primary path. Guests have no cloud account — delete workouts in Logbook or remove the app. Revoke HealthKit access in iOS Settings → Health → Data Access &amp; Devices.</p>
+      <h2>11. Data deletion</h2>
+      <p>SUPKA has no SUPKA user account to delete. Delete workouts in the app. Removing the app removes app data on that device, subject to operating-system behavior and any backups.</p>
+      <p>A backup copy in iCloud or Google Drive stays in your quota until you delete it there. Removing local workouts, or removing the app, does not by itself delete that backup, and it does not delete records held by Apple, Google, weather providers, or other providers that the operator does not control.</p>
+      <p>App Store purchases and subscriptions stay with your Apple ID. Deleting app data does not refund a purchase. You can revoke HealthKit access in iOS Settings → Health → Data Access &amp; Devices.</p>
+      <p>You can email <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a> about information the operator controls. This page does not promise deletion of data held only on your device or in an Apple or Google account we cannot reach.</p>
 
-      <h2>5. Your Rights</h2>
-      <p>You have the right to request access to your personal data or the deletion of your account and associated cloud data at any time via <strong>Delete Account</strong> in the app or by contacting us.</p>
+      <h2>12. Your rights</h2>
+      <p>The rights available to you depend on the law that applies to the information we hold. Where an applicable law gives you a right, you may ask us about personal information we hold, subject to that law’s conditions and exceptions. This page does not create a right that the applicable law does not provide, and it does not promise an unconditional right to export or erase all information. Some data lives only on your device or in Apple or Google accounts we cannot reach.</p>
 
-      <h2>6. Contact</h2>
+      <h2>13. Contact</h2>
       <p>Questions: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a></p>
-
-      <h2>7. Apple Health Integration</h2>
-      <p>SUPKA optionally integrates with Apple Health (HealthKit).</p>
-      <ul>
-        <li><strong>Data:</strong> With your permission, we may read and write workout-related data (such as active energy, distance, duration, and heart-rate related workout data) so sessions appear in Apple Health and contribute to Activity Rings where applicable.</li>
-        <li><strong>Control:</strong> Revoke access anytime in iOS Settings → Health → Data Access &amp; Devices. We do not sell or share your health data with third-party advertisers.</li>
-      </ul>
     </article>
   </main>
 </body>
